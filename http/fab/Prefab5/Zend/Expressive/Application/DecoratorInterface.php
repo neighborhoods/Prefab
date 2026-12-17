@@ -13,19 +13,19 @@ interface DecoratorInterface extends MiddlewareInterface, RequestHandlerInterfac
 
     public function pipe($middlewareOrPath, $middleware = null): void;
 
-    public function route(string $path, $middleware, array $methods = null, string $name = null): Router\Route;
+    public function route(string $path, $middleware, ?array $methods = null, ?string $name = null): Router\Route;
 
-    public function get(string $path, $middleware, string $name = null): Router\Route;
+    public function get(string $path, $middleware, ?string $name = null): Router\Route;
 
     public function post(string $path, $middleware, $name = null): Router\Route;
 
-    public function put(string $path, $middleware, string $name = null): Router\Route;
+    public function put(string $path, $middleware, ?string $name = null): Router\Route;
 
-    public function patch(string $path, $middleware, string $name = null): Router\Route;
+    public function patch(string $path, $middleware, ?string $name = null): Router\Route;
 
-    public function delete(string $path, $middleware, string $name = null): Router\Route;
+    public function delete(string $path, $middleware, ?string $name = null): Router\Route;
 
-    public function any(string $path, $middleware, string $name = null): Router\Route;
+    public function any(string $path, $middleware, ?string $name = null): Router\Route;
 
     public function getRoutes(): array;
 }
