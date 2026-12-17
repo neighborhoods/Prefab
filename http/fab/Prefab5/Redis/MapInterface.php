@@ -12,10 +12,10 @@ interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \
     public function offsetGet($index): \Redis;
 
     /** @param \Redis $redis */
-    public function offsetSet($index, $redis);
+    public function offsetSet($index, $redis): void;
 
     /** @param \Redis $redis */
-    public function append($redis);
+    public function append($redis): void;
 
     public function current(): \Redis;
 

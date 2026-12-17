@@ -28,13 +28,13 @@ class Map extends \ArrayIterator implements MapInterface
     }
 
     /** @param SortOrderInterface $sortorder */
-    public function offsetSet($index, $sortorder)
+    public function offsetSet($index, $sortorder): void
     {
         parent::offsetSet($index, $this->assertValidArrayItemType($sortorder));
     }
 
     /** @param SortOrderInterface $sortorder */
-    public function append($sortorder)
+    public function append($sortorder): void
     {
         $this->assertValidArrayItemType($sortorder);
         parent::append($sortorder);

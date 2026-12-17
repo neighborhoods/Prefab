@@ -14,10 +14,10 @@ interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \
     public function offsetGet($index): SortOrderInterface;
 
     /** @param SortOrderInterface $sortorder */
-    public function offsetSet($index, $sortorder);
+    public function offsetSet($index, $sortorder): void;
 
     /** @param SortOrderInterface $sortorder */
-    public function append($sortorder);
+    public function append($sortorder): void;
 
     public function current(): SortOrderInterface;
 

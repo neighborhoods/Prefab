@@ -27,13 +27,13 @@ class Map extends \ArrayIterator implements MapInterface
     }
 
     /** @param ConstantInterface $Constant */
-    public function offsetSet($index, $Constant)
+    public function offsetSet($index, $Constant): void
     {
         parent::offsetSet($index, $this->assertValidArrayItemType($Constant));
     }
 
     /** @param ConstantInterface $Constant */
-    public function append($Constant)
+    public function append($Constant): void
     {
         $this->assertValidArrayItemType($Constant);
         parent::append($Constant);
@@ -71,4 +71,5 @@ class Map extends \ArrayIterator implements MapInterface
 
         return $this;
     }
+    
 }

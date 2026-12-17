@@ -27,13 +27,13 @@ class Map extends \ArrayIterator implements MapInterface
     }
 
     /** @param DaoPropertyInterface $DaoProperty */
-    public function offsetSet($index, $DaoProperty)
+    public function offsetSet($index, $DaoProperty): void
     {
         parent::offsetSet($index, $this->assertValidArrayItemType($DaoProperty));
     }
 
     /** @param DaoPropertyInterface $DaoProperty */
-    public function append($DaoProperty)
+    public function append($DaoProperty): void
     {
         $this->assertValidArrayItemType($DaoProperty);
         parent::append($DaoProperty);
@@ -71,4 +71,5 @@ class Map extends \ArrayIterator implements MapInterface
 
         return $this;
     }
+    
 }

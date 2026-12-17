@@ -26,13 +26,13 @@ class Map extends \ArrayIterator implements MapInterface
     }
 
     /** @param \Redis $redis */
-    public function offsetSet($index, $redis)
+    public function offsetSet($index, $redis): void
     {
         parent::offsetSet($index, $this->assertValidArrayItemType($redis));
     }
 
     /** @param \Redis $redis */
-    public function append($redis)
+    public function append($redis): void
     {
         $this->assertValidArrayItemType($redis);
         parent::append($redis);

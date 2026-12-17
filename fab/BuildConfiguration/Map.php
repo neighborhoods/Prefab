@@ -27,13 +27,13 @@ class Map extends \ArrayIterator implements MapInterface
     }
 
     /** @param BuildConfigurationInterface $BuildConfiguration */
-    public function offsetSet($index, $BuildConfiguration)
+    public function offsetSet($index, $BuildConfiguration): void
     {
         parent::offsetSet($index, $this->assertValidArrayItemType($BuildConfiguration));
     }
 
     /** @param BuildConfigurationInterface $BuildConfiguration */
-    public function append($BuildConfiguration)
+    public function append($BuildConfiguration): void
     {
         $this->assertValidArrayItemType($BuildConfiguration);
         parent::append($BuildConfiguration);
@@ -71,4 +71,5 @@ class Map extends \ArrayIterator implements MapInterface
 
         return $this;
     }
+    
 }

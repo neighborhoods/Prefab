@@ -28,13 +28,13 @@ class Map extends \ArrayIterator implements MapInterface
     }
 
     /** @param VisitorInterface $visitor */
-    public function offsetSet($index, $visitor)
+    public function offsetSet($index, $visitor): void
     {
         parent::offsetSet($index, $this->assertValidArrayItemType($visitor));
     }
 
     /** @param VisitorInterface $visitor */
-    public function append($visitor)
+    public function append($visitor): void
     {
         $this->assertValidArrayItemType($visitor);
         parent::append($visitor);
