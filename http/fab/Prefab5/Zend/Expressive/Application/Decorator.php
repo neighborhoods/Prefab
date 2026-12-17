@@ -54,7 +54,7 @@ class Decorator implements DecoratorInterface
         }
     }
 
-    public function route(string $path, $middleware, array $methods = null, string $name = null): Router\Route
+    public function route(string $path, $middleware, ?array $methods = null, ?string $name = null): Router\Route
     {
         if ($this->hasZendExpressiveApplicationDecorator()) {
             $route = $this->getZendExpressiveApplicationDecorator()->route($path, $middleware, $methods, $name);
@@ -65,7 +65,7 @@ class Decorator implements DecoratorInterface
         return $route;
     }
 
-    public function get(string $path, $middleware, string $name = null): Router\Route
+    public function get(string $path, $middleware, ?string $name = null): Router\Route
     {
         if ($this->hasZendExpressiveApplicationDecorator()) {
             $route = $this->getZendExpressiveApplicationDecorator()->get($path, $middleware, $name . '-GET');
@@ -87,7 +87,7 @@ class Decorator implements DecoratorInterface
         return $route;
     }
 
-    public function put(string $path, $middleware, string $name = null): Router\Route
+    public function put(string $path, $middleware, ?string $name = null): Router\Route
     {
         if ($this->hasZendExpressiveApplicationDecorator()) {
             $route = $this->getZendExpressiveApplicationDecorator()->put($path, $middleware, $name . '-PUT');
@@ -98,7 +98,7 @@ class Decorator implements DecoratorInterface
         return $route;
     }
 
-    public function patch(string $path, $middleware, string $name = null): Router\Route
+    public function patch(string $path, $middleware, ?string $name = null): Router\Route
     {
         if ($this->hasZendExpressiveApplicationDecorator()) {
             $route = $this->getZendExpressiveApplicationDecorator()->patch($path, $middleware, $name . '-PATCH');
@@ -109,7 +109,7 @@ class Decorator implements DecoratorInterface
         return $route;
     }
 
-    public function delete(string $path, $middleware, string $name = null): Router\Route
+    public function delete(string $path, $middleware, ?string $name = null): Router\Route
     {
         if ($this->hasZendExpressiveApplicationDecorator()) {
             $route = $this->getZendExpressiveApplicationDecorator()->delete($path, $middleware, $name . '-DELETE');
@@ -120,7 +120,7 @@ class Decorator implements DecoratorInterface
         return $route;
     }
 
-    public function any(string $path, $middleware, string $name = null): Router\Route
+    public function any(string $path, $middleware, ?string $name = null): Router\Route
     {
         if ($this->hasZendExpressiveApplicationDecorator()) {
             $route = $this->getZendExpressiveApplicationDecorator()($path, $middleware, $name . '-ANY');
