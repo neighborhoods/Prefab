@@ -14,7 +14,7 @@ class Filter implements FilterInterface
     /** @var string */
     protected $glue;
 
-    public function jsonSerialize()
+    public function jsonSerialize(): mixed
     {
         return get_object_vars($this);
     }

@@ -31,7 +31,7 @@ class SearchCriteria implements SearchCriteriaInterface
     /** @var int */
     protected $currentPage;
 
-    public function jsonSerialize()
+    public function jsonSerialize(): mixed
     {
         return get_object_vars($this);
     }
