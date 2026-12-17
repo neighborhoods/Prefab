@@ -38,7 +38,7 @@ class MapJsonSerializeMethod implements AnnotationProcessorInterface
         if (isset($record[self::STATIC_CONTEXT_RECORD_KEY_SERIALIZES_AS_ARRAY]) && $record[self::STATIC_CONTEXT_RECORD_KEY_SERIALIZES_AS_ARRAY]) {
             $replacement = <<< EOF
 
-    public function jsonSerialize()
+    public function jsonSerialize(): mixed
     {
         return \$this->toArray();
     }

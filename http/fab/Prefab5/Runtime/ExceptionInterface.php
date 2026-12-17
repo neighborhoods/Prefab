@@ -9,5 +9,5 @@ interface ExceptionInterface extends \Throwable, \JsonSerializable
 
     public function addMessage(string $additionalMessage): ExceptionInterface;
 
-    public function jsonSerialize();
+    public function jsonSerialize(): mixed;
 }
