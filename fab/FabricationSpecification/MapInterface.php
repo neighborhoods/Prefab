@@ -6,6 +6,7 @@ namespace Neighborhoods\Prefab\FabricationSpecification;
 use Neighborhoods\Prefab\FabricationSpecificationInterface;
 
 interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \Countable
+    
 {
     /** @param FabricationSpecificationInterface ...$FabricationSpecifications */
     public function __construct(array $FabricationSpecifications = [], int $flags = 0);

@@ -6,6 +6,7 @@ namespace Neighborhoods\Prefab\DaoProperty;
 use Neighborhoods\Prefab\DaoPropertyInterface;
 
 interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \Countable
+    
 {
     /** @param DaoPropertyInterface ...$DaoPropertys */
     public function __construct(array $DaoPropertys = [], int $flags = 0);

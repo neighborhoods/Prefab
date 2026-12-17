@@ -6,6 +6,7 @@ namespace Neighborhoods\Prefab\Actor;
 use Neighborhoods\Prefab\ActorInterface;
 
 interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \Countable
+    
 {
     /** @param ActorInterface ...$Actors */
     public function __construct(array $Actors = [], int $flags = 0);

@@ -6,6 +6,7 @@ namespace Neighborhoods\Prefab\Constant;
 use Neighborhoods\Prefab\ConstantInterface;
 
 interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \Countable
+    
 {
     /** @param ConstantInterface ...$Constants */
     public function __construct(array $Constants = [], int $flags = 0);
