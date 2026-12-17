@@ -71,4 +71,5 @@ class Map extends \ArrayIterator implements MapInterface
 
         return $this;
     }
+    
 }

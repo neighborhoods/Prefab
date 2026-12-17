@@ -6,6 +6,7 @@ namespace Neighborhoods\Prefab\AnnotationProcessorRecord\StaticContextRecord;
 use Neighborhoods\Prefab\AnnotationProcessorRecord\StaticContextRecordInterface;
 
 interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \Countable
+    
 {
     /** @param StaticContextRecordInterface ...$StaticContextRecords */
     public function __construct(array $StaticContextRecords = [], int $flags = 0);

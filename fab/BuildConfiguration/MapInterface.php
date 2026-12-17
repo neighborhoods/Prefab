@@ -6,6 +6,7 @@ namespace Neighborhoods\Prefab\BuildConfiguration;
 use Neighborhoods\Prefab\BuildConfigurationInterface;
 
 interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \Countable
+    
 {
     /** @param BuildConfigurationInterface ...$BuildConfigurations */
     public function __construct(array $BuildConfigurations = [], int $flags = 0);
