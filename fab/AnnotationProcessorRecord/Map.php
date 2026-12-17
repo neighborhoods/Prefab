@@ -27,13 +27,13 @@ class Map extends \ArrayIterator implements MapInterface
     }
 
     /** @param AnnotationProcessorRecordInterface $AnnotationProcessorRecord */
-    public function offsetSet($index, $AnnotationProcessorRecord)
+    public function offsetSet($index, $AnnotationProcessorRecord): void
     {
         parent::offsetSet($index, $this->assertValidArrayItemType($AnnotationProcessorRecord));
     }
 
     /** @param AnnotationProcessorRecordInterface $AnnotationProcessorRecord */
-    public function append($AnnotationProcessorRecord)
+    public function append($AnnotationProcessorRecord): void
     {
         $this->assertValidArrayItemType($AnnotationProcessorRecord);
         parent::append($AnnotationProcessorRecord);

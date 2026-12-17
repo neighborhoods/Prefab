@@ -14,10 +14,10 @@ interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \
     public function offsetGet($index): DaoPropertyInterface;
 
     /** @param DaoPropertyInterface $DaoProperty */
-    public function offsetSet($index, $DaoProperty);
+    public function offsetSet($index, $DaoProperty): void;
 
     /** @param DaoPropertyInterface $DaoProperty */
-    public function append($DaoProperty);
+    public function append($DaoProperty): void;
 
     public function current(): DaoPropertyInterface;
 

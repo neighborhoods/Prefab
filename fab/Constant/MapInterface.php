@@ -14,10 +14,10 @@ interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \
     public function offsetGet($index): ConstantInterface;
 
     /** @param ConstantInterface $Constant */
-    public function offsetSet($index, $Constant);
+    public function offsetSet($index, $Constant): void;
 
     /** @param ConstantInterface $Constant */
-    public function append($Constant);
+    public function append($Constant): void;
 
     public function current(): ConstantInterface;
 

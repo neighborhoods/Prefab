@@ -14,10 +14,10 @@ interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \
     public function offsetGet($index): BuildConfigurationInterface;
 
     /** @param BuildConfigurationInterface $BuildConfiguration */
-    public function offsetSet($index, $BuildConfiguration);
+    public function offsetSet($index, $BuildConfiguration): void;
 
     /** @param BuildConfigurationInterface $BuildConfiguration */
-    public function append($BuildConfiguration);
+    public function append($BuildConfiguration): void;
 
     public function current(): BuildConfigurationInterface;
 

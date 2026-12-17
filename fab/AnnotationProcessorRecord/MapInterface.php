@@ -14,10 +14,10 @@ interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \
     public function offsetGet($index): AnnotationProcessorRecordInterface;
 
     /** @param AnnotationProcessorRecordInterface $AnnotationProcessorRecord */
-    public function offsetSet($index, $AnnotationProcessorRecord);
+    public function offsetSet($index, $AnnotationProcessorRecord): void;
 
     /** @param AnnotationProcessorRecordInterface $AnnotationProcessorRecord */
-    public function append($AnnotationProcessorRecord);
+    public function append($AnnotationProcessorRecord): void;
 
     public function current(): AnnotationProcessorRecordInterface;
 

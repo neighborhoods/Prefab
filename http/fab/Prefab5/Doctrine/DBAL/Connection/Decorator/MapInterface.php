@@ -14,10 +14,10 @@ interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \
     public function offsetGet($index): DecoratorInterface;
 
     /** @param DecoratorInterface $decorator */
-    public function offsetSet($index, $decorator);
+    public function offsetSet($index, $decorator): void;
 
     /** @param DecoratorInterface $decorator */
-    public function append($decorator);
+    public function append($decorator): void;
 
     public function current(): DecoratorInterface;
 

@@ -14,10 +14,10 @@ interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \
     public function offsetGet($index): FabricationSpecificationInterface;
 
     /** @param FabricationSpecificationInterface $FabricationSpecification */
-    public function offsetSet($index, $FabricationSpecification);
+    public function offsetSet($index, $FabricationSpecification): void;
 
     /** @param FabricationSpecificationInterface $FabricationSpecification */
-    public function append($FabricationSpecification);
+    public function append($FabricationSpecification): void;
 
     public function current(): FabricationSpecificationInterface;
 

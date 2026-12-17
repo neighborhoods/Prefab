@@ -27,13 +27,13 @@ class Map extends \ArrayIterator implements MapInterface
     }
 
     /** @param StaticContextRecordInterface $StaticContextRecord */
-    public function offsetSet($index, $StaticContextRecord)
+    public function offsetSet($index, $StaticContextRecord): void
     {
         parent::offsetSet($index, $this->assertValidArrayItemType($StaticContextRecord));
     }
 
     /** @param StaticContextRecordInterface $StaticContextRecord */
-    public function append($StaticContextRecord)
+    public function append($StaticContextRecord): void
     {
         $this->assertValidArrayItemType($StaticContextRecord);
         parent::append($StaticContextRecord);

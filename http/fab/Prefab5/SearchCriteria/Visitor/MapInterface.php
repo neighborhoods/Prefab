@@ -14,10 +14,10 @@ interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \
     public function offsetGet($index): VisitorInterface;
 
     /** @param VisitorInterface $visitor */
-    public function offsetSet($index, $visitor);
+    public function offsetSet($index, $visitor): void;
 
     /** @param VisitorInterface $visitor */
-    public function append($visitor);
+    public function append($visitor): void;
 
     public function current(): VisitorInterface;
 

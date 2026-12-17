@@ -14,10 +14,10 @@ interface MapInterface extends \SeekableIterator, \ArrayAccess, \Serializable, \
     public function offsetGet($index): FilterInterface;
 
     /** @param FilterInterface $filter */
-    public function offsetSet($index, $filter);
+    public function offsetSet($index, $filter): void;
 
     /** @param FilterInterface $filter */
-    public function append($filter);
+    public function append($filter): void;
 
     public function current(): FilterInterface;
 
